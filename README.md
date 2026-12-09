@@ -17,157 +17,161 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 
 ### Open-Source Contributions
 
-60 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
+64 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
 
 #### OpenAI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 1 | [**Tart**](https://github.com/openai/tart) | [#1451](https://github.com/openai/tart/pull/1451) | Fixed Tart’s `PATH` lookup so directories and non-executable files no longer hide working tools such as Docker credential helpers. |
-| 2 | [**Tart**](https://github.com/openai/tart) | [#1450](https://github.com/openai/tart/pull/1450) | Gave exact registry hostnames priority in Docker’s `credHelpers` configuration, so Tart consistently selects the registry-specific helper when a wildcard also matches. |
-| 3 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4995](https://github.com/openai/openai-agents-python/pull/4995) | Fixed a hang when a transcription session is closed during setup, so transcript consumers can finish. |
-| 4 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4982](https://github.com/openai/openai-agents-python/pull/4982) | Counted shell and `apply_patch` calls in session tool-usage statistics, including those in existing records. |
-| 5 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4909](https://github.com/openai/openai-agents-python/pull/4909) | Made the encrypted-session quick start work with its documented install, adding explicit session cleanup and PostgreSQL dependencies. |
-| 6 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4822](https://github.com/openai/openai-agents-python/pull/4822) | Stopped empty session branches from creating phantom turn-0 usage records, so totals match actual conversation turns. |
-| 7 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4743](https://github.com/openai/openai-agents-python/pull/4743) | Clarified the async database driver and authentication dependencies for SQLAlchemy sessions, helping users avoid missing-driver setup errors. |
-| 8 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4739](https://github.com/openai/openai-agents-python/pull/4739) | Kept Pydantic `Field` constraints on variadic tool arguments, so their bounds reach the JSON schema and are enforced at runtime. |
+| 1 | [**Orchard**](https://github.com/openai/orchard) | [#533](https://github.com/openai/orchard/pull/533) | Preserved explicitly supplied client credentials when loading the default controller address, so requests use the intended service account. |
+| 2 | [**Orchard**](https://github.com/openai/orchard) | [#544](https://github.com/openai/orchard/pull/544) | Corrected the default memory shown by `orchard get worker`, which previously printed the CPU count on both lines. |
+| 3 | [**Orchard**](https://github.com/openai/orchard) | [#543](https://github.com/openai/orchard/pull/543) | Required an empty-valued label to be present on a worker before scheduling a VM that requests it. |
+| 4 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#6579](https://github.com/openai/openai-agents-python/pull/6579) | Co-authored a maintainer's fix that stops the Codex CLI and its stderr reader when a prompt write fails or is canceled. [Co-author credit](https://github.com/openai/openai-agents-python/commit/f3be03cee2d6cfb278cdb31c2c39baf1e44934f4). |
+| 5 | [**Tart**](https://github.com/openai/tart) | [#1451](https://github.com/openai/tart/pull/1451) | Fixed Tart’s `PATH` lookup so directories and non-executable files no longer hide working tools such as Docker credential helpers. |
+| 6 | [**Tart**](https://github.com/openai/tart) | [#1450](https://github.com/openai/tart/pull/1450) | Gave exact registry hostnames priority in Docker’s `credHelpers` configuration, so Tart consistently selects the registry-specific helper when a wildcard also matches. |
+| 7 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4995](https://github.com/openai/openai-agents-python/pull/4995) | Fixed a hang when a transcription session is closed during setup, so transcript consumers can finish. |
+| 8 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4982](https://github.com/openai/openai-agents-python/pull/4982) | Counted shell and `apply_patch` calls in session tool-usage statistics, including those in existing records. |
+| 9 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4909](https://github.com/openai/openai-agents-python/pull/4909) | Made the encrypted-session quick start work with its documented install, adding explicit session cleanup and PostgreSQL dependencies. |
+| 10 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4822](https://github.com/openai/openai-agents-python/pull/4822) | Stopped empty session branches from creating phantom turn-0 usage records, so totals match actual conversation turns. |
+| 11 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4743](https://github.com/openai/openai-agents-python/pull/4743) | Clarified the async database driver and authentication dependencies for SQLAlchemy sessions, helping users avoid missing-driver setup errors. |
+| 12 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4739](https://github.com/openai/openai-agents-python/pull/4739) | Kept Pydantic `Field` constraints on variadic tool arguments, so their bounds reach the JSON schema and are enforced at runtime. |
 
 #### Anthropic
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 9 | [**Buffa**](https://github.com/anthropics/buffa) | [#688](https://github.com/anthropics/buffa/pull/688) | Made `DescriptorPool` reject oneofs whose members are split by an outside field in declaration order, matching `protoc`. |
-| 10 | [**Buffa**](https://github.com/anthropics/buffa) | [#414](https://github.com/anthropics/buffa/pull/414) | Added fallible generated-to-dynamic message conversion that returns structured errors for missing types and decode failures. |
-| 11 | [**Buffa**](https://github.com/anthropics/buffa) | [#442](https://github.com/anthropics/buffa/pull/442) | Let custom string types supply owned storage for Protobuf messages and generated views through explicit copying, alongside their borrowing conversions. |
+| 13 | [**Buffa**](https://github.com/anthropics/buffa) | [#688](https://github.com/anthropics/buffa/pull/688) | Made `DescriptorPool` reject oneofs whose members are split by an outside field in declaration order, matching `protoc`. |
+| 14 | [**Buffa**](https://github.com/anthropics/buffa) | [#414](https://github.com/anthropics/buffa/pull/414) | Added fallible generated-to-dynamic message conversion that returns structured errors for missing types and decode failures. |
+| 15 | [**Buffa**](https://github.com/anthropics/buffa) | [#442](https://github.com/anthropics/buffa/pull/442) | Let custom string types supply owned storage for Protobuf messages and generated views through explicit copying, alongside their borrowing conversions. |
 
 #### Google
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 12 | [**ADK**](https://github.com/google/adk-python) | [#7473](https://github.com/google/adk-python/pull/7473) | Excluded `thought=True` parts from `PreloadMemoryTool`, so the model's earlier reasoning is not injected as past conversation. Integrated into main through Copybara as [b138b5a](https://github.com/google/adk-python/commit/b138b5a6a84762c51b30311a2d9c97ab4713bc93). |
-| 13 | [**ADK**](https://github.com/google/adk-python) | [#7400](https://github.com/google/adk-python/pull/7400) | Fixed double-counting of cumulative cache invocation counts across repeated updates. Integrated into main through Copybara as [1492ff7](https://github.com/google/adk-python/commit/1492ff70ddb8ebd5b7fbd1bd4cbef3ac59bb670e). |
-| 14 | [**MCP Security**](https://github.com/google/mcp-security) | [#287](https://github.com/google/mcp-security/pull/287) | Exposed alert IDs and triage verdicts so SecOps workflows can run end to end. |
+| 16 | [**ADK**](https://github.com/google/adk-python) | [#7473](https://github.com/google/adk-python/pull/7473) | Excluded `thought=True` parts from `PreloadMemoryTool`, so the model's earlier reasoning is not injected as past conversation. Integrated into main through Copybara as [b138b5a](https://github.com/google/adk-python/commit/b138b5a6a84762c51b30311a2d9c97ab4713bc93). |
+| 17 | [**ADK**](https://github.com/google/adk-python) | [#7400](https://github.com/google/adk-python/pull/7400) | Fixed double-counting of cumulative cache invocation counts across repeated updates. Integrated into main through Copybara as [1492ff7](https://github.com/google/adk-python/commit/1492ff70ddb8ebd5b7fbd1bd4cbef3ac59bb670e). |
+| 18 | [**MCP Security**](https://github.com/google/mcp-security) | [#287](https://github.com/google/mcp-security/pull/287) | Exposed alert IDs and triage verdicts so SecOps workflows can run end to end. |
 
 #### Microsoft
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 15 | [**Quantum Development Kit**](https://github.com/microsoft/qdk) | [#4360](https://github.com/microsoft/qdk/pull/4360) | Made `IsResourceEstimating()` return `false` on the Q# stabilizer simulator, so programs can check their execution mode without triggering an unknown intrinsic error. |
-| 16 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#583](https://github.com/microsoft/agent-lightning/pull/583) | Gave the local runner a clear native-Windows boundary: it now fails fast before starting workers. |
-| 17 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#573](https://github.com/microsoft/agent-lightning/pull/573) | Stopped requests from being dropped when model providers return missing or malformed token IDs. |
-| 18 | [**ONNX Script**](https://github.com/microsoft/onnxscript) | [#3061](https://github.com/microsoft/onnxscript/pull/3061) | Enabled constant folding for `SplitToSequence` with an omitted split input and known axis size (opset 18+), so downstream sequence indexing can simplify. |
-| 19 | [**RAMPART**](https://github.com/microsoft/RAMPART) | [#179](https://github.com/microsoft/RAMPART/pull/179) | Stopped reports with identical timestamps from overwriting each other, using exclusive file creation and collision-safe filenames. |
+| 19 | [**Quantum Development Kit**](https://github.com/microsoft/qdk) | [#4360](https://github.com/microsoft/qdk/pull/4360) | Made `IsResourceEstimating()` return `false` on the Q# stabilizer simulator, so programs can check their execution mode without triggering an unknown intrinsic error. |
+| 20 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#583](https://github.com/microsoft/agent-lightning/pull/583) | Gave the local runner a clear native-Windows boundary: it now fails fast before starting workers. |
+| 21 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#573](https://github.com/microsoft/agent-lightning/pull/573) | Stopped requests from being dropped when model providers return missing or malformed token IDs. |
+| 22 | [**ONNX Script**](https://github.com/microsoft/onnxscript) | [#3061](https://github.com/microsoft/onnxscript/pull/3061) | Enabled constant folding for `SplitToSequence` with an omitted split input and known axis size (opset 18+), so downstream sequence indexing can simplify. |
+| 23 | [**RAMPART**](https://github.com/microsoft/RAMPART) | [#179](https://github.com/microsoft/RAMPART/pull/179) | Stopped reports with identical timestamps from overwriting each other, using exclusive file creation and collision-safe filenames. |
 
 #### NVIDIA
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 20 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#467](https://github.com/NVIDIA/SkillSpector/pull/467) | Made recursive scans pipeable: without an output file, combined JSON goes to stdout, status and warnings to stderr. |
-| 21 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#463](https://github.com/NVIDIA/SkillSpector/pull/463) | Made the Claude, Codex, and Gemini CLI providers honor model-registry overrides. Malformed entries are handled without crashing. |
-| 22 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#191](https://github.com/NVIDIA/SkillEvaluator/pull/191) | Fixed embedding-catalog saves rejecting multiline skill descriptions, so line breaks and tabs now save and reload intact. |
-| 23 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#129](https://github.com/NVIDIA/SkillEvaluator/pull/129) | Reported malformed or unreadable policy files with clear, path-specific CLI errors, so configuration problems are easy to locate. |
-| 24 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#109](https://github.com/NVIDIA/SkillEvaluator/pull/109) | Extended link validation to CommonMark references, HTML anchors, and images, ignoring false positives in comments and code. |
-| 25 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#106](https://github.com/NVIDIA/SkillEvaluator/pull/106) | Made Gitleaks checks deterministic and fail-safe on shallow histories, without weakening scheduled repo-wide audits. |
-| 26 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#84](https://github.com/NVIDIA/SkillEvaluator/pull/84) | Fixed false agent-runtime failures caused by health checks matching against raw transcript text. |
-| 27 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#107](https://github.com/NVIDIA/SkillEvaluator/pull/107) | Closed a gap where PEP 508 environment markers could hide unpinned packages from the dependency check. |
-| 28 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#178](https://github.com/NVIDIA/SkillEvaluator/pull/178) | Replaced crashes on non-string YAML keys with readable validation errors in skill, plugin, rule, and workflow files, including nested metadata. |
-| 29 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#648](https://github.com/NVIDIA-NeMo/Run/pull/648) | Made local job status report the requested process, so a successful sibling in a job group no longer masks a failed one. |
-| 30 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#649](https://github.com/NVIDIA-NeMo/Run/pull/649) | Stopped HTML escaping from altering commands in inline and absolute-path Slurm templates, so quotes and shell operators render as written. |
-| 31 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#650](https://github.com/NVIDIA-NeMo/Run/pull/650) | Made `import_executor` honor `call=False`, returning factories uncalled instead of raising `TypeError` when they require arguments. |
-| 32 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#646](https://github.com/NVIDIA-NeMo/Run/pull/646) | Fixed `HybridPackager` packaging and cleanup when job directories, archive names, or sub-archive paths contain spaces or apostrophes. |
-| 33 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#645](https://github.com/NVIDIA-NeMo/Run/pull/645) | Fixed `GitArchivePackager` packaging and cleanup when repository or output paths contain spaces. |
-| 34 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#598](https://github.com/NVIDIA-NeMo/Run/pull/598) | Preserved Windows drive-letter and UNC paths when parsing config section suffixes, so exports and lazy loading open the intended files. |
-| 35 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#637](https://github.com/NVIDIA-NeMo/Run/pull/637) | Fixed `PatternPackager` archive creation when the output path contains spaces, with temporary files still cleaned up. |
+| 24 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#467](https://github.com/NVIDIA/SkillSpector/pull/467) | Made recursive scans pipeable: without an output file, combined JSON goes to stdout, status and warnings to stderr. |
+| 25 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#463](https://github.com/NVIDIA/SkillSpector/pull/463) | Made the Claude, Codex, and Gemini CLI providers honor model-registry overrides. Malformed entries are handled without crashing. |
+| 26 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#191](https://github.com/NVIDIA/SkillEvaluator/pull/191) | Fixed embedding-catalog saves rejecting multiline skill descriptions, so line breaks and tabs now save and reload intact. |
+| 27 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#129](https://github.com/NVIDIA/SkillEvaluator/pull/129) | Reported malformed or unreadable policy files with clear, path-specific CLI errors, so configuration problems are easy to locate. |
+| 28 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#109](https://github.com/NVIDIA/SkillEvaluator/pull/109) | Extended link validation to CommonMark references, HTML anchors, and images, ignoring false positives in comments and code. |
+| 29 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#106](https://github.com/NVIDIA/SkillEvaluator/pull/106) | Made Gitleaks checks deterministic and fail-safe on shallow histories, without weakening scheduled repo-wide audits. |
+| 30 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#84](https://github.com/NVIDIA/SkillEvaluator/pull/84) | Fixed false agent-runtime failures caused by health checks matching against raw transcript text. |
+| 31 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#107](https://github.com/NVIDIA/SkillEvaluator/pull/107) | Closed a gap where PEP 508 environment markers could hide unpinned packages from the dependency check. |
+| 32 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#178](https://github.com/NVIDIA/SkillEvaluator/pull/178) | Replaced crashes on non-string YAML keys with readable validation errors in skill, plugin, rule, and workflow files, including nested metadata. |
+| 33 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#648](https://github.com/NVIDIA-NeMo/Run/pull/648) | Made local job status report the requested process, so a successful sibling in a job group no longer masks a failed one. |
+| 34 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#649](https://github.com/NVIDIA-NeMo/Run/pull/649) | Stopped HTML escaping from altering commands in inline and absolute-path Slurm templates, so quotes and shell operators render as written. |
+| 35 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#650](https://github.com/NVIDIA-NeMo/Run/pull/650) | Made `import_executor` honor `call=False`, returning factories uncalled instead of raising `TypeError` when they require arguments. |
+| 36 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#646](https://github.com/NVIDIA-NeMo/Run/pull/646) | Fixed `HybridPackager` packaging and cleanup when job directories, archive names, or sub-archive paths contain spaces or apostrophes. |
+| 37 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#645](https://github.com/NVIDIA-NeMo/Run/pull/645) | Fixed `GitArchivePackager` packaging and cleanup when repository or output paths contain spaces. |
+| 38 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#598](https://github.com/NVIDIA-NeMo/Run/pull/598) | Preserved Windows drive-letter and UNC paths when parsing config section suffixes, so exports and lazy loading open the intended files. |
+| 39 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#637](https://github.com/NVIDIA-NeMo/Run/pull/637) | Fixed `PatternPackager` archive creation when the output path contains spaces, with temporary files still cleaned up. |
 
 #### AWS
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 36 | [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python) | [#1365](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1365) | Preserved saved job results and checkpoints when serialization fails, allowing a later save to succeed. |
-| 37 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3497](https://github.com/aws/aws-sdk-pandas/pull/3497) | Preserved Athena decimal precision in Arrow-backed query results, including chunked reads, nulls and empty results. |
-| 38 | [**s3transfer**](https://github.com/boto/s3transfer) | [#423](https://github.com/boto/s3transfer/pull/423) | Kept `ReadFileChunk` reads within the chunk, so negative read sizes and reads after seeking past its end no longer return data from beyond the part. |
+| 40 | [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python) | [#1365](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1365) | Preserved saved job results and checkpoints when serialization fails, allowing a later save to succeed. |
+| 41 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3497](https://github.com/aws/aws-sdk-pandas/pull/3497) | Preserved Athena decimal precision in Arrow-backed query results, including chunked reads, nulls and empty results. |
+| 42 | [**s3transfer**](https://github.com/boto/s3transfer) | [#423](https://github.com/boto/s3transfer/pull/423) | Kept `ReadFileChunk` reads within the chunk, so negative read sizes and reads after seeking past its end no longer return data from beyond the part. |
 
 #### Apple
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 39 | [**Core ML Tools**](https://github.com/apple/coremltools) | [#2849](https://github.com/apple/coremltools/pull/2849) | Rejected inverted `RangeDim` bounds at construction when the upper bound is positive, catching invalid input shapes early. |
+| 43 | [**Core ML Tools**](https://github.com/apple/coremltools) | [#2849](https://github.com/apple/coremltools/pull/2849) | Rejected inverted `RangeDim` bounds at construction when the upper bound is positive, catching invalid input shapes early. |
 
 #### Tesla
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 40 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
-| 41 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
+| 44 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
+| 45 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
 
 #### Cloudflare
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 42 | [**Cloudflare Agents**](https://github.com/cloudflare/agents) | [#2326](https://github.com/cloudflare/agents/pull/2326) | Fixed method-override detection after Agent wraps methods, removing false skills warnings and restoring missing-classifier warnings. I authored the fix; a maintainer rebased it and merged it through their own pull request. |
+| 46 | [**Cloudflare Agents**](https://github.com/cloudflare/agents) | [#2326](https://github.com/cloudflare/agents/pull/2326) | Fixed method-override detection after Agent wraps methods, removing false skills warnings and restoring missing-classifier warnings. I authored the fix; a maintainer rebased it and merged it through their own pull request. |
 
 #### Tracel AI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 43 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
+| 47 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
 
 #### Bitcoin
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 44 | [**Bitcoin Improvement Proposals**](https://github.com/bitcoin/bips) | [#2380](https://github.com/bitcoin/bips/pull/2380) | Made the BIP 360 reference script exit with status 1 after reporting test vector failures, so automated checks can detect mismatches. |
+| 48 | [**Bitcoin Improvement Proposals**](https://github.com/bitcoin/bips) | [#2380](https://github.com/bitcoin/bips/pull/2380) | Made the BIP 360 reference script exit with status 1 after reporting test vector failures, so automated checks can detect mismatches. |
 
 #### Electrum
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 45 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
+| 49 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
 
 #### LAPACK
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 46 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
-| 47 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
-| 48 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
-| 49 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
-| 50 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
+| 50 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
+| 51 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
+| 52 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
+| 53 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
+| 54 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
 
 #### h5py
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 51 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
+| 55 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
 
 #### Joblib
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 52 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
+| 56 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
 
 #### Boltons
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 53 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
+| 57 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
 
 #### fsspec
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 54 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
-| 55 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
-| 56 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
-| 57 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
-| 58 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
+| 58 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
+| 59 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
+| 60 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
+| 61 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
+| 62 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
 
 #### Flop Labs
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 59 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
-| 60 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
+| 63 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
+| 64 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
 
 ---
 
