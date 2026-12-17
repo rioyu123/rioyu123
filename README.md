@@ -19,7 +19,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 
 72 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
 
-#### <img src="https://avatars.githubusercontent.com/u/14957082?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;OpenAI
+#### <img src="https://avatars.githubusercontent.com/u/14957082?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;OpenAI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -36,7 +36,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 11 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4743](https://github.com/openai/openai-agents-python/pull/4743) | Clarified the async database driver and authentication dependencies for SQLAlchemy sessions, helping users avoid missing-driver setup errors. |
 | 12 | [**Agents SDK**](https://github.com/openai/openai-agents-python) | [#4739](https://github.com/openai/openai-agents-python/pull/4739) | Kept Pydantic `Field` constraints on variadic tool arguments, so their bounds reach the JSON schema and are enforced at runtime. |
 
-#### <img src="https://avatars.githubusercontent.com/u/76263028?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Anthropic
+#### <img src="https://avatars.githubusercontent.com/u/76263028?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Anthropic
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -44,7 +44,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 14 | [**Buffa**](https://github.com/anthropics/buffa) | [#414](https://github.com/anthropics/buffa/pull/414) | Added fallible generated-to-dynamic message conversion that returns structured errors for missing types and decode failures. |
 | 15 | [**Buffa**](https://github.com/anthropics/buffa) | [#442](https://github.com/anthropics/buffa/pull/442) | Let custom string types supply owned storage for Protobuf messages and generated views through explicit copying, alongside their borrowing conversions. |
 
-#### <img src="https://avatars.githubusercontent.com/u/1342004?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Google
+#### <img src="https://avatars.githubusercontent.com/u/1342004?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Google
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -52,7 +52,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 17 | [**ADK**](https://github.com/google/adk-python) | [#7400](https://github.com/google/adk-python/pull/7400) | Fixed double-counting of cumulative cache invocation counts across repeated updates. Integrated into main through Copybara as [1492ff7](https://github.com/google/adk-python/commit/1492ff70ddb8ebd5b7fbd1bd4cbef3ac59bb670e). |
 | 18 | [**MCP Security**](https://github.com/google/mcp-security) | [#287](https://github.com/google/mcp-security/pull/287) | Exposed alert IDs and triage verdicts so SecOps workflows can run end to end. |
 
-#### <img src="https://avatars.githubusercontent.com/u/6154722?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Microsoft
+#### <img src="https://avatars.githubusercontent.com/u/6154722?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Microsoft
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -69,7 +69,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 29 | [**ONNX Script**](https://github.com/microsoft/onnxscript) | [#3061](https://github.com/microsoft/onnxscript/pull/3061) | Enabled constant folding for `SplitToSequence` with an omitted split input and known axis size (opset 18+), so downstream sequence indexing can simplify. |
 | 30 | [**RAMPART**](https://github.com/microsoft/RAMPART) | [#179](https://github.com/microsoft/RAMPART/pull/179) | Stopped reports with identical timestamps from overwriting each other, using exclusive file creation and collision-safe filenames. |
 
-#### <img src="https://docs.nvidia.com/apple-touch-icon.png" width="24" height="24" align="absmiddle" alt=""> &nbsp;NVIDIA
+#### <img src="https://docs.nvidia.com/apple-touch-icon.png" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;NVIDIA
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -90,7 +90,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 45 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#598](https://github.com/NVIDIA-NeMo/Run/pull/598) | Preserved Windows drive-letter and UNC paths when parsing config section suffixes, so exports and lazy loading open the intended files. |
 | 46 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#637](https://github.com/NVIDIA-NeMo/Run/pull/637) | Fixed `PatternPackager` archive creation when the output path contains spaces, with temporary files still cleaned up. |
 
-#### <img src="https://avatars.githubusercontent.com/u/2232217?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;AWS
+#### <img src="https://avatars.githubusercontent.com/u/2232217?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;AWS
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -99,44 +99,44 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 49 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3497](https://github.com/aws/aws-sdk-pandas/pull/3497) | Preserved Athena decimal precision in Arrow-backed query results, including chunked reads, nulls and empty results. |
 | 50 | [**s3transfer**](https://github.com/boto/s3transfer) | [#423](https://github.com/boto/s3transfer/pull/423) | Kept `ReadFileChunk` reads within the chunk, so negative read sizes and reads after seeking past its end no longer return data from beyond the part. |
 
-#### <img src="https://avatars.githubusercontent.com/u/10639145?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Apple
+#### <img src="https://avatars.githubusercontent.com/u/10639145?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Apple
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 51 | [**Core ML Tools**](https://github.com/apple/coremltools) | [#2849](https://github.com/apple/coremltools/pull/2849) | Rejected inverted `RangeDim` bounds at construction when the upper bound is positive, catching invalid input shapes early. |
 
-#### <img src="https://avatars.githubusercontent.com/u/3066035?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Tesla
+#### <img src="https://avatars.githubusercontent.com/u/3066035?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Tesla
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 52 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
 | 53 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
 
-#### <img src="https://avatars.githubusercontent.com/u/314135?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Cloudflare
+#### <img src="https://avatars.githubusercontent.com/u/314135?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Cloudflare
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 54 | [**Cloudflare Agents**](https://github.com/cloudflare/agents) | [#2326](https://github.com/cloudflare/agents/pull/2326) | Fixed method-override detection after Agent wraps methods, removing false skills warnings and restoring missing-classifier warnings. I authored the fix; a maintainer rebased it and merged it through their own pull request. |
 
-#### <img src="https://avatars.githubusercontent.com/u/111992358?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Tracel AI
+#### <img src="https://avatars.githubusercontent.com/u/111992358?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Tracel AI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 55 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
 
-#### <img src="https://bitcoin.org/img/icons/logo_ios.png" width="24" height="24" align="absmiddle" alt=""> &nbsp;Bitcoin
+#### <img src="https://bitcoin.org/img/icons/logo_ios.png" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Bitcoin
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 56 | [**Bitcoin Improvement Proposals**](https://github.com/bitcoin/bips) | [#2380](https://github.com/bitcoin/bips/pull/2380) | Made the BIP 360 reference script exit with status 1 after reporting test vector failures, so automated checks can detect mismatches. |
 
-#### <img src="https://raw.githubusercontent.com/spesmilo/electrum/397b390ddacdd891c4f7a284ee15598bde53299e/electrum/gui/icons/electrum.png" width="24" height="24" align="absmiddle" alt=""> &nbsp;Electrum
+#### <img src="https://raw.githubusercontent.com/spesmilo/electrum/397b390ddacdd891c4f7a284ee15598bde53299e/electrum/gui/icons/electrum.png" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Electrum
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 57 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
 
-#### <img src="https://avatars.githubusercontent.com/u/18730638?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;LAPACK
+#### <img src="https://avatars.githubusercontent.com/u/18730638?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;LAPACK
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -146,25 +146,25 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 61 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
 | 62 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
 
-#### <img src="https://avatars.githubusercontent.com/u/2389852?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;h5py
+#### <img src="https://avatars.githubusercontent.com/u/2389852?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;h5py
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 63 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
 
-#### <img src="https://avatars.githubusercontent.com/u/332661?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Joblib
+#### <img src="https://avatars.githubusercontent.com/u/332661?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Joblib
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 64 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
 
-#### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f529.png?v8" width="24" height="24" align="absmiddle" alt=""> &nbsp;Boltons
+#### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f529.png?v8" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Boltons
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
 | 65 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
 
-#### <img src="https://avatars.githubusercontent.com/u/92825505?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;fsspec
+#### <img src="https://avatars.githubusercontent.com/u/92825505?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;fsspec
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
@@ -174,7 +174,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 69 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
 | 70 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
 
-#### <img src="https://avatars.githubusercontent.com/u/289122458?s=64" width="24" height="24" align="absmiddle" alt=""> &nbsp;Flop Labs
+#### <img src="https://avatars.githubusercontent.com/u/289122458?s=64" width="24" height="24" align="absmiddle" alt="">&nbsp;&nbsp;Flop Labs
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
