@@ -1,6 +1,5 @@
 # Hi, I'm Rio 👋
 
-Building for an agent-first world.
 
 A decade of hands-on engineering across enterprise platforms and AI infrastructure. Today I focus on AI agents and the systems that make them work in practice.
 
