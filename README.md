@@ -16,7 +16,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 
 ### Open-Source Contributions
 
-73 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
+78 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
 
 #### <img src="https://avatars.githubusercontent.com/u/14957082?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;OpenAI
 
@@ -65,121 +65,146 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 26 | [**Quantum Development Kit**](https://github.com/microsoft/qdk) | [#4360](https://github.com/microsoft/qdk/pull/4360) | Made `IsResourceEstimating()` return `false` on the Q# stabilizer simulator, so programs can check their execution mode without triggering an unknown intrinsic error. |
 | 27 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#583](https://github.com/microsoft/agent-lightning/pull/583) | Gave the local runner a clear native-Windows boundary: it now fails fast before starting workers. |
 | 28 | [**Agent Lightning**](https://github.com/microsoft/agent-lightning) | [#573](https://github.com/microsoft/agent-lightning/pull/573) | Stopped requests from being dropped when model providers return missing or malformed token IDs. |
-| 29 | [**ONNX Script**](https://github.com/microsoft/onnxscript) | [#3061](https://github.com/microsoft/onnxscript/pull/3061) | Enabled constant folding for `SplitToSequence` with an omitted split input and known axis size (opset 18+), so downstream sequence indexing can simplify. |
+| 29 | [**ONNX Script**](https://microsoft.github.io/onnxscript/) | [#3061](https://github.com/rioyu123/onnxscript/commit/daf4fbb729fa5d14570f36726937350b15f45e8e) | Enabled constant folding for `SplitToSequence` with an omitted split input and known axis size (opset 18+), so downstream sequence indexing can simplify. |
 | 30 | [**RAMPART**](https://github.com/microsoft/RAMPART) | [#179](https://github.com/microsoft/RAMPART/pull/179) | Stopped reports with identical timestamps from overwriting each other, using exclusive file creation and collision-safe filenames. |
+
+#### <img src="https://avatars.githubusercontent.com/u/16943930?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Meta
+
+| No. | Project | PR | Impact |
+| ---: | :------ | :-- | :----- |
+| 31 | [**Faiss**](https://github.com/facebookresearch/faiss) | [#5610](https://github.com/facebookresearch/faiss/pull/5610) | Preserved Panorama storage when cloning `IndexIVFFlatPanorama` so the clone can search independently and return matching IDs and distances ([merged via Meta CodeSync](https://github.com/facebookresearch/faiss/commit/bc8e23c109c0c9eb71753ac2974ff83a420e638b)). |
 
 #### <img src="https://docs.nvidia.com/apple-touch-icon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;NVIDIA
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 31 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#467](https://github.com/NVIDIA/SkillSpector/pull/467) | Made recursive scans pipeable: without an output file, combined JSON goes to stdout, status and warnings to stderr. |
-| 32 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#463](https://github.com/NVIDIA/SkillSpector/pull/463) | Made the Claude, Codex, and Gemini CLI providers honor model-registry overrides. Malformed entries are handled without crashing. |
-| 33 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#191](https://github.com/NVIDIA/SkillEvaluator/pull/191) | Fixed embedding-catalog saves rejecting multiline skill descriptions, so line breaks and tabs now save and reload intact. |
-| 34 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#129](https://github.com/NVIDIA/SkillEvaluator/pull/129) | Reported malformed or unreadable policy files with clear, path-specific CLI errors, so configuration problems are easy to locate. |
-| 35 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#109](https://github.com/NVIDIA/SkillEvaluator/pull/109) | Extended link validation to CommonMark references, HTML anchors, and images, ignoring false positives in comments and code. |
-| 36 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#106](https://github.com/NVIDIA/SkillEvaluator/pull/106) | Made Gitleaks checks deterministic and fail-safe on shallow histories, without weakening scheduled repo-wide audits. |
-| 37 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#84](https://github.com/NVIDIA/SkillEvaluator/pull/84) | Fixed false agent-runtime failures caused by health checks matching against raw transcript text. |
-| 38 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#107](https://github.com/NVIDIA/SkillEvaluator/pull/107) | Closed a gap where PEP 508 environment markers could hide unpinned packages from the dependency check. |
-| 39 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#178](https://github.com/NVIDIA/SkillEvaluator/pull/178) | Replaced crashes on non-string YAML keys with readable validation errors in skill, plugin, rule, and workflow files, including nested metadata. |
-| 40 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#648](https://github.com/NVIDIA-NeMo/Run/pull/648) | Made local job status report the requested process, so a successful sibling in a job group no longer masks a failed one. |
-| 41 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#649](https://github.com/NVIDIA-NeMo/Run/pull/649) | Stopped HTML escaping from altering commands in inline and absolute-path Slurm templates, so quotes and shell operators render as written. |
-| 42 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#650](https://github.com/NVIDIA-NeMo/Run/pull/650) | Made `import_executor` honor `call=False`, returning factories uncalled instead of raising `TypeError` when they require arguments. |
-| 43 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#646](https://github.com/NVIDIA-NeMo/Run/pull/646) | Fixed `HybridPackager` packaging and cleanup when job directories, archive names, or sub-archive paths contain spaces or apostrophes. |
-| 44 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#645](https://github.com/NVIDIA-NeMo/Run/pull/645) | Fixed `GitArchivePackager` packaging and cleanup when repository or output paths contain spaces. |
-| 45 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#598](https://github.com/NVIDIA-NeMo/Run/pull/598) | Preserved Windows drive-letter and UNC paths when parsing config section suffixes, so exports and lazy loading open the intended files. |
-| 46 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#637](https://github.com/NVIDIA-NeMo/Run/pull/637) | Fixed `PatternPackager` archive creation when the output path contains spaces, with temporary files still cleaned up. |
+| 32 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#467](https://github.com/NVIDIA/SkillSpector/pull/467) | Made recursive scans pipeable: without an output file, combined JSON goes to stdout, status and warnings to stderr. |
+| 33 | [**SkillSpector**](https://github.com/NVIDIA/SkillSpector) | [#463](https://github.com/NVIDIA/SkillSpector/pull/463) | Made the Claude, Codex, and Gemini CLI providers honor model-registry overrides. Malformed entries are handled without crashing. |
+| 34 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#191](https://github.com/NVIDIA/SkillEvaluator/pull/191) | Fixed embedding-catalog saves rejecting multiline skill descriptions, so line breaks and tabs now save and reload intact. |
+| 35 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#129](https://github.com/NVIDIA/SkillEvaluator/pull/129) | Reported malformed or unreadable policy files with clear, path-specific CLI errors, so configuration problems are easy to locate. |
+| 36 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#109](https://github.com/NVIDIA/SkillEvaluator/pull/109) | Extended link validation to CommonMark references, HTML anchors, and images, ignoring false positives in comments and code. |
+| 37 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#106](https://github.com/NVIDIA/SkillEvaluator/pull/106) | Made Gitleaks checks deterministic and fail-safe on shallow histories, without weakening scheduled repo-wide audits. |
+| 38 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#84](https://github.com/NVIDIA/SkillEvaluator/pull/84) | Fixed false agent-runtime failures caused by health checks matching against raw transcript text. |
+| 39 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#107](https://github.com/NVIDIA/SkillEvaluator/pull/107) | Closed a gap where PEP 508 environment markers could hide unpinned packages from the dependency check. |
+| 40 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | [#178](https://github.com/NVIDIA/SkillEvaluator/pull/178) | Replaced crashes on non-string YAML keys with readable validation errors in skill, plugin, rule, and workflow files, including nested metadata. |
+| 41 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#648](https://github.com/NVIDIA-NeMo/Run/pull/648) | Made local job status report the requested process, so a successful sibling in a job group no longer masks a failed one. |
+| 42 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#649](https://github.com/NVIDIA-NeMo/Run/pull/649) | Stopped HTML escaping from altering commands in inline and absolute-path Slurm templates, so quotes and shell operators render as written. |
+| 43 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#650](https://github.com/NVIDIA-NeMo/Run/pull/650) | Made `import_executor` honor `call=False`, returning factories uncalled instead of raising `TypeError` when they require arguments. |
+| 44 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#646](https://github.com/NVIDIA-NeMo/Run/pull/646) | Fixed `HybridPackager` packaging and cleanup when job directories, archive names, or sub-archive paths contain spaces or apostrophes. |
+| 45 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#645](https://github.com/NVIDIA-NeMo/Run/pull/645) | Fixed `GitArchivePackager` packaging and cleanup when repository or output paths contain spaces. |
+| 46 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#598](https://github.com/NVIDIA-NeMo/Run/pull/598) | Preserved Windows drive-letter and UNC paths when parsing config section suffixes, so exports and lazy loading open the intended files. |
+| 47 | [**NeMo Run**](https://github.com/NVIDIA-NeMo/Run) | [#637](https://github.com/NVIDIA-NeMo/Run/pull/637) | Fixed `PatternPackager` archive creation when the output path contains spaces, with temporary files still cleaned up. |
 
 #### <img src="https://avatars.githubusercontent.com/u/2232217?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;AWS
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 47 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3584](https://github.com/aws/aws-sdk-pandas/pull/3584) | Fixed `read_sql_query()` failing to parse RDS Data API results when `TIME` or `DATETIME` values included fractional seconds. |
-| 48 | [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python) | [#1365](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1365) | Preserved saved job results and checkpoints when serialization fails, allowing a later save to succeed. |
-| 49 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3497](https://github.com/aws/aws-sdk-pandas/pull/3497) | Preserved Athena decimal precision in Arrow-backed query results, including chunked reads, nulls and empty results. |
-| 50 | [**s3transfer**](https://github.com/boto/s3transfer) | [#423](https://github.com/boto/s3transfer/pull/423) | Kept `ReadFileChunk` reads within the chunk, so negative read sizes and reads after seeking past its end no longer return data from beyond the part. |
+| 48 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3584](https://github.com/aws/aws-sdk-pandas/pull/3584) | Fixed `read_sql_query()` failing to parse RDS Data API results when `TIME` or `DATETIME` values included fractional seconds. |
+| 49 | [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python) | [#1365](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1365) | Preserved saved job results and checkpoints when serialization fails, allowing a later save to succeed. |
+| 50 | [**AWS SDK for pandas**](https://github.com/aws/aws-sdk-pandas) | [#3497](https://github.com/aws/aws-sdk-pandas/pull/3497) | Preserved Athena decimal precision in Arrow-backed query results, including chunked reads, nulls and empty results. |
+| 51 | [**s3transfer**](https://github.com/boto/s3transfer) | [#423](https://github.com/boto/s3transfer/pull/423) | Kept `ReadFileChunk` reads within the chunk, so negative read sizes and reads after seeking past its end no longer return data from beyond the part. |
 
 #### <img src="https://avatars.githubusercontent.com/u/10639145?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Apple
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 51 | [**Core ML Tools**](https://github.com/apple/coremltools) | [#2849](https://github.com/apple/coremltools/pull/2849) | Rejected inverted `RangeDim` bounds at construction when the upper bound is positive, catching invalid input shapes early. |
+| 52 | [**Core ML Tools**](https://github.com/apple/coremltools) | [#2849](https://github.com/apple/coremltools/pull/2849) | Rejected inverted `RangeDim` bounds at construction when the upper bound is positive, catching invalid input shapes early. |
 
 #### <img src="https://bitcoin.org/img/icons/logo_ios.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Bitcoin
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 52 | [**Bitcoin Improvement Proposals**](https://github.com/bitcoin/bips) | [#2380](https://github.com/bitcoin/bips/pull/2380) | Made the BIP 360 reference script exit with status 1 after reporting test vector failures, so automated checks can detect mismatches. |
+| 53 | [**Bitcoin Improvement Proposals**](https://github.com/bitcoin/bips) | [#2380](https://github.com/bitcoin/bips/pull/2380) | Made the BIP 360 reference script exit with status 1 after reporting test vector failures, so automated checks can detect mismatches. |
 
 #### <img src="https://avatars.githubusercontent.com/u/314135?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Cloudflare
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 53 | [**Cloudflare Agents**](https://github.com/cloudflare/agents) | [#2326](https://github.com/cloudflare/agents/pull/2326) | Fixed method-override detection after Agent wraps methods, removing false skills warnings and restoring missing-classifier warnings. I authored the fix; a maintainer rebased it and merged it through their own pull request. |
+| 54 | [**Cloudflare Agents**](https://github.com/cloudflare/agents) | [#2326](https://github.com/cloudflare/agents/pull/2326) | Fixed method-override detection after Agent wraps methods, removing false skills warnings and restoring missing-classifier warnings. I authored the fix; a maintainer rebased it and merged it through their own pull request. |
 
 #### <img src="https://avatars.githubusercontent.com/u/3066035?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Tesla
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 54 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
-| 55 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
+| 55 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
+| 56 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
+
+#### <img src="https://avatars.githubusercontent.com/u/40835596?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;FLA
+
+| No. | Project | PR | Impact |
+| ---: | :------ | :-- | :----- |
+| 57 | [**Flash Linear Attention**](https://github.com/fla-org/flash-linear-attention) | [#2296](https://github.com/fla-org/flash-linear-attention/pull/2296) | Fixed cache writeback for non-contiguous views in FLA’s `ShortConvolution.step` on the Triton backend so each decoding step sees the latest token history. |
+
+#### <img src="https://avatars.githubusercontent.com/u/84374044?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;WeNet Community
+
+| No. | Project | PR | Impact |
+| ---: | :------ | :-- | :----- |
+| 58 | [**WeNet**](https://github.com/wenet-e2e/wenet) | [#2865](https://github.com/wenet-e2e/wenet/pull/2865) | Reused cached GPU memory between steps in `attention_beam_search`, cutting median search time from 744 to 497 ms in a synthetic benchmark on an RTX 4080 SUPER. |
+
+#### <img src="https://raw.githubusercontent.com/liguobao/ds-harness-remote/987bcd71da8e182893d03fdae8e9f43bc54625dd/packages/app-core/assets/icon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;DSH Remote (community project)
+
+| No. | Project | PR | Impact |
+| ---: | :------ | :-- | :----- |
+| 59 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1121](https://github.com/liguobao/ds-harness-remote/pull/1121) | Fixed stale session history after reconnects by reading from the server until a fresh snapshot arrives. Offline access still uses the last saved snapshot. |
+| 60 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1122](https://github.com/liguobao/ds-harness-remote/pull/1122) | Prevented retries from joining a canceled history request while keeping shared reads active for callers still waiting. |
 
 #### <img src="https://avatars.githubusercontent.com/u/111992358?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Tracel AI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 56 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
+| 61 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
 
 #### <img src="https://raw.githubusercontent.com/spesmilo/electrum/397b390ddacdd891c4f7a284ee15598bde53299e/electrum/gui/icons/electrum.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Electrum
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 57 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
+| 62 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
 
 #### <img src="https://avatars.githubusercontent.com/u/18730638?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;LAPACK
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 58 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1539](https://github.com/Reference-LAPACK/lapack/pull/1539) | Limited `IxAMAX` scans in conservative non-transposed `xLATBS` to the active band when `BIGNUM - XBND == BIGNUM`, reducing repeated scans during `xPBCON` and `xTBCON` condition estimation across all four precisions. |
-| 59 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
-| 60 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
-| 61 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
-| 62 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
-| 63 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
+| 63 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1539](https://github.com/Reference-LAPACK/lapack/pull/1539) | Limited `IxAMAX` scans in conservative non-transposed `xLATBS` to the active band when `BIGNUM - XBND == BIGNUM`, reducing repeated scans during `xPBCON` and `xTBCON` condition estimation across all four precisions. |
+| 64 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
+| 65 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
+| 66 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
+| 67 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
+| 68 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
 
 #### <img src="https://avatars.githubusercontent.com/u/2389852?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;h5py
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 64 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
+| 69 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
 
 #### <img src="https://avatars.githubusercontent.com/u/332661?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Joblib
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 65 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
+| 70 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
 
 #### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f529.png?v8" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Boltons
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 66 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
+| 71 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
 
 #### <img src="https://avatars.githubusercontent.com/u/92825505?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;fsspec
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 67 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
-| 68 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
-| 69 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
-| 70 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
-| 71 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
+| 72 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
+| 73 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
+| 74 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
+| 75 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
+| 76 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
 
 #### <img src="https://avatars.githubusercontent.com/u/289122458?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Flop Labs
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 72 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
-| 73 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
+| 77 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
+| 78 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
 
 ---
 
