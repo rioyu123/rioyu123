@@ -16,7 +16,7 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 
 ### Open-Source Contributions
 
-80 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
+81 accepted open-source contributions. [Earlier snapshot (October 30, 2026)](https://github.com/rioyu123/rioyu123/blob/ae141badecd9711c6aa5eded45425aff1b412a59/README.md#open-source-contributions).
 
 #### <img src="https://avatars.githubusercontent.com/u/14957082?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;OpenAI
 
@@ -129,94 +129,100 @@ A decade of hands-on engineering across enterprise platforms and AI infrastructu
 | 55 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#228](https://github.com/teslamotors/fixed-containers/pull/228) | Fixed a compilation error in `OptionalReference::emplace()` where a parameter shadowed an accessor, and used `std::addressof` to handle overloaded address-of operators. |
 | 56 | [**Fixed Containers**](https://github.com/teslamotors/fixed-containers) | [#227](https://github.com/teslamotors/fixed-containers/pull/227) | Made empty-range insertion in `FixedList` return the original position, matching standard container semantics. |
 
+#### <img src="https://avatars.githubusercontent.com/u/18461506?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Tencent
+
+| No. | Project | PR | Impact |
+| ---: | :------ | :-- | :----- |
+| 57 | [**AngelSlim**](https://github.com/Tencent/AngelSlim) | [#433](https://github.com/Tencent/AngelSlim/pull/433) | Fixed a crash on the first forward pass of converted dynamic FP8 models by computing the missing activation scale on each call. |
+
 #### <img src="https://avatars.githubusercontent.com/u/109655068?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Xorbits
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 57 | [**Xinference**](https://github.com/xorbitsai/inference) | [#6745](https://github.com/xorbitsai/inference/pull/6745) | Fixed single-request and chunked sampling in the Transformers backend so `repetition_penalty` values between 0 and 1 boost previously seen tokens. |
+| 58 | [**Xinference**](https://github.com/xorbitsai/inference) | [#6745](https://github.com/xorbitsai/inference/pull/6745) | Fixed single-request and chunked sampling in the Transformers backend so `repetition_penalty` values between 0 and 1 boost previously seen tokens. |
 
 #### <img src="https://avatars.githubusercontent.com/u/264091041?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;openJiuwen
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 58 | [**Agent Core**](https://github.com/openJiuwen-ai/agent-core) | [#4277](https://github.com/openJiuwen-ai/agent-core/pull/4277) | Updated `PersonalContextConfig.from_dict()` to name the provider and report its full service count and limit when a single provider exceeds the cap ([integrated via GitCode](https://github.com/openJiuwen-ai/agent-core/commit/071b19c869f4adca04c56a5ca9e8b1c63b8321a5)). |
+| 59 | [**Agent Core**](https://github.com/openJiuwen-ai/agent-core) | [#4277](https://github.com/openJiuwen-ai/agent-core/pull/4277) | Updated `PersonalContextConfig.from_dict()` to name the provider and report its full service count and limit when a single provider exceeds the cap ([integrated via GitCode](https://github.com/openJiuwen-ai/agent-core/commit/071b19c869f4adca04c56a5ca9e8b1c63b8321a5)). |
 
 #### <img src="https://avatars.githubusercontent.com/u/40835596?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;FLA
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 59 | [**Flash Linear Attention**](https://github.com/fla-org/flash-linear-attention) | [#2296](https://github.com/fla-org/flash-linear-attention/pull/2296) | Fixed cache writeback for non-contiguous views in FLA’s `ShortConvolution.step` on the Triton backend so each decoding step sees the latest token history. |
+| 60 | [**Flash Linear Attention**](https://github.com/fla-org/flash-linear-attention) | [#2296](https://github.com/fla-org/flash-linear-attention/pull/2296) | Fixed cache writeback for non-contiguous views in FLA’s `ShortConvolution.step` on the Triton backend so each decoding step sees the latest token history. |
 
 #### <img src="https://avatars.githubusercontent.com/u/84374044?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;WeNet Community
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 60 | [**WeNet**](https://github.com/wenet-e2e/wenet) | [#2865](https://github.com/wenet-e2e/wenet/pull/2865) | Reused cached GPU memory between steps in `attention_beam_search`, cutting median search time from 744 to 497 ms in a synthetic benchmark on an RTX 4080 SUPER. |
+| 61 | [**WeNet**](https://github.com/wenet-e2e/wenet) | [#2865](https://github.com/wenet-e2e/wenet/pull/2865) | Reused cached GPU memory between steps in `attention_beam_search`, cutting median search time from 744 to 497 ms in a synthetic benchmark on an RTX 4080 SUPER. |
 
 #### <img src="https://raw.githubusercontent.com/liguobao/ds-harness-remote/987bcd71da8e182893d03fdae8e9f43bc54625dd/packages/app-core/assets/icon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;DSH Remote (community project)
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 61 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1121](https://github.com/liguobao/ds-harness-remote/pull/1121) | Fixed stale session history after reconnects by reading from the server until a fresh snapshot arrives. Offline access still uses the last saved snapshot. |
-| 62 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1122](https://github.com/liguobao/ds-harness-remote/pull/1122) | Prevented retries from joining a canceled history request while keeping shared reads active for callers still waiting. |
+| 62 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1121](https://github.com/liguobao/ds-harness-remote/pull/1121) | Fixed stale session history after reconnects by reading from the server until a fresh snapshot arrives. Offline access still uses the last saved snapshot. |
+| 63 | [**DeepSeek Harness Remote**](https://github.com/liguobao/ds-harness-remote) | [#1122](https://github.com/liguobao/ds-harness-remote/pull/1122) | Prevented retries from joining a canceled history request while keeping shared reads active for callers still waiting. |
 
 #### <img src="https://avatars.githubusercontent.com/u/111992358?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Tracel AI
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 63 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
+| 64 | [**Burn**](https://github.com/tracel-ai/burn) | [#5494](https://github.com/tracel-ai/burn/pull/5494) | Kept extensionless Burnpack paths as given through atomic saves, overwrite protection, and store round-trips, with no silent `.bpk` fallback. |
 
 #### <img src="https://raw.githubusercontent.com/spesmilo/electrum/397b390ddacdd891c4f7a284ee15598bde53299e/electrum/gui/icons/electrum.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Electrum
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 64 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
+| 65 | [**Electrum**](https://github.com/spesmilo/electrum) | [#11341](https://github.com/spesmilo/electrum/pull/11341) | Restored Ledger device detection on Bitcoin Testnet4 by mapping Electrum’s `testnet4` network to the Ledger SDK’s test chain. |
 
 #### <img src="https://avatars.githubusercontent.com/u/18730638?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;LAPACK
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 65 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1539](https://github.com/Reference-LAPACK/lapack/pull/1539) | Limited `IxAMAX` scans in conservative non-transposed `xLATBS` to the active band when `BIGNUM - XBND == BIGNUM`, reducing repeated scans during `xPBCON` and `xTBCON` condition estimation across all four precisions. |
-| 66 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
-| 67 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
-| 68 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
-| 69 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
-| 70 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
+| 66 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1539](https://github.com/Reference-LAPACK/lapack/pull/1539) | Limited `IxAMAX` scans in conservative non-transposed `xLATBS` to the active band when `BIGNUM - XBND == BIGNUM`, reducing repeated scans during `xPBCON` and `xTBCON` condition estimation across all four precisions. |
+| 67 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1529](https://github.com/Reference-LAPACK/lapack/pull/1529) | Added a dedicated regression-test input for the scalar case of the cosine-sine decomposition (`M=P=Q=1`) in all four precisions. |
+| 68 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1524](https://github.com/Reference-LAPACK/lapack/pull/1524) | Fixed the row-major LAPACKE `trevc` wrappers so callers can request just left or right eigenvectors and pass a one-element array for the unused side. |
+| 69 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1525](https://github.com/Reference-LAPACK/lapack/pull/1525) | Row-major LAPACKE `tgevc` wrappers now accept a one-element array for the unused output when computing only left or only right generalized eigenvectors of a matrix pair. |
+| 70 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1523](https://github.com/Reference-LAPACK/lapack/pull/1523) | Row-major LAPACKE `trsna` wrappers now accept a leading dimension of one for unused eigenvector arrays, matching column-major behavior when estimating eigenvector separation. |
+| 71 | [**LAPACK**](https://github.com/Reference-LAPACK/lapack) | [#1433](https://github.com/Reference-LAPACK/lapack/pull/1433) | Corrected zero-pivot column updates in six symmetric and Hermitian factorization routines, so factors of singular matrices reconstruct the input. |
 
 #### <img src="https://avatars.githubusercontent.com/u/2389852?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;h5py
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 71 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
+| 72 | [**h5py**](https://github.com/h5py/h5py) | [#2986](https://github.com/h5py/h5py/pull/2986) | Made per-dataset zero cache settings take effect and prevented errors from empty external-file and virtual-dataset prefixes. |
 
 #### <img src="https://avatars.githubusercontent.com/u/332661?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Joblib
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 72 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
+| 73 | [**Joblib**](https://github.com/joblib/joblib) | [#1872](https://github.com/joblib/joblib/pull/1872) | Kept reversed memory-mapped array views correct across parallel workers, including writes back to the shared file. |
 
 #### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f529.png?v8" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Boltons
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 73 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
+| 74 | [**Boltons**](https://github.com/mahmoud/boltons) | [#534](https://github.com/mahmoud/boltons/pull/534) | Stopped sorted statistics from reordering the original data, keeping mode results independent of earlier calculations. Reimplemented and credited by the maintainer in [#609](https://github.com/mahmoud/boltons/pull/609). |
 
 #### <img src="https://avatars.githubusercontent.com/u/92825505?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;fsspec
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 74 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
-| 75 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
-| 76 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
-| 77 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
-| 78 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
+| 75 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2196](https://github.com/fsspec/filesystem_spec/pull/2196) | Made negative start offsets in FTP `cat_file` count back from the end of the file instead of sending an invalid offset. |
+| 76 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2197](https://github.com/fsspec/filesystem_spec/pull/2197) | Normalized protocol prefixes and leading slashes in the shared archive `ls`, so ZIP listings return the correct directory contents. |
+| 77 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2198](https://github.com/fsspec/filesystem_spec/pull/2198) | Encoded literal GitHub filenames in content API requests, so names with `#`, `?`, or percent escapes resolve to the correct file for reads and deletes. |
+| 78 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2127](https://github.com/fsspec/filesystem_spec/pull/2127) | Fixed `DirFileSystem` detailed listings so `glob` and `find` return relative names that read back through the same wrapper. |
+| 79 | [**fsspec**](https://github.com/fsspec/filesystem_spec) | [#2221](https://github.com/fsspec/filesystem_spec/pull/2221) | Made direct FTP reads and downloads with full URLs behave like buffered reads by normalizing paths before sending commands. |
 
 #### <img src="https://avatars.githubusercontent.com/u/289122458?s=64" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;Flop Labs
 
 | No. | Project | PR | Impact |
 | ---: | :------ | :-- | :----- |
-| 79 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
-| 80 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
+| 80 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#135](https://github.com/flop-labs/technocore-chat/pull/135) | Stopped `HEAD` requests from appending messages or burning nonces, so read-only routes stay read-only. |
+| 81 | [**Technocore**](https://github.com/flop-labs/technocore-chat) | [#126](https://github.com/flop-labs/technocore-chat/pull/126) | Prevented HTTP 500 errors when the idle reaper removes room or note files during a read; permission errors still surface. |
 
 ---
 
